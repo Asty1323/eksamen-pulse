@@ -165,6 +165,12 @@ margin-top: 150px;
     margin-right: 30px;
    
 }
+.top-nav button{
+    background-color: transparent;
+    border: none;
+    padding:0;
+    cursor:pointer;
+}
 
 .top-nav img{
     width: 30px;
@@ -765,8 +771,8 @@ background-size: cover;
 background-repeat: no-repeat;
 background-attachment: fixed;
 background-position: center;
-
-
+display: flex;
+flex-direction: column;
 }
 
 
