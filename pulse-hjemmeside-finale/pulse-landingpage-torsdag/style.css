@@ -319,16 +319,22 @@ article {
 
 
 /* ================= Funktioner ================= */
-#Funktioner
-{
-        
+.funktioner{
+    display:flex;
+    background-color:#ffffff;
+
 }
-.feature-tekst
+.funktioner button
 {
-display: flex;
-flex-direction: column;
-align-content: center;
-justify-content: right;
+    background-color: transparent;
+    border: none;
+    padding:0;
+    cursor:pointer;
+    padding:1%;
+}
+
+.funktion-sektion{
+    background-color:white;
 }
 
 .funktioner-tekst-billede
