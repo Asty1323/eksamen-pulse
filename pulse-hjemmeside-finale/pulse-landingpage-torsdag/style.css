@@ -37,7 +37,8 @@ background-size: cover;
 background-repeat: no-repeat;
 background-attachment: fixed;
 background-position: center;
-
+margin:0;
+padding:0;
 }
 /* ================= Herosektion ================= */
 
@@ -149,6 +150,13 @@ margin-top: 150px;
     z-index: 10;
 }
 
+header{
+position: sticky;
+   top:0;
+   overflow:hidden;
+   background-color: #211F1F;
+   z-index: 1000;
+}
 .top-nav{
         /* position: absolute; */
     /* top: 30px; */
@@ -163,7 +171,8 @@ margin-top: 150px;
     justify-content: flex-end;
     margin-top: -50px;
     margin-right: 30px;
-   
+    
+
 }
 .top-nav button{
     background-color: transparent;
