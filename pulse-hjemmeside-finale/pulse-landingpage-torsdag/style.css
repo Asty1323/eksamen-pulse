@@ -321,14 +321,7 @@ article {
 /* ================= Funktioner ================= */
 #Funktioner
 {
-        /* background-color: var(--primary-color); */
-    display: flex;
-    flex-wrap: wrap;
-    flex-direction: column-reverse;
-    /* align-items: flex-start; */
-    margin-left: 150px;
-    margin-bottom: -51px;
-    font-size: 35px;
+        
 }
 .feature-tekst
 {
