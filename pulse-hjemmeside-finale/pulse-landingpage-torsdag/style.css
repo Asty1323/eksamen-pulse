@@ -99,6 +99,7 @@ justify-content: center;
     bottom: 250px;
     left: 150px; */
     border-color: var(--secondary-conlor);
+     cursor:pointer;
 }
 
 h1{
@@ -220,7 +221,7 @@ margin-top: -17px;
     /* margin-right:6%;  */
 }
 .product-cards img {
-    width: 30%;
+    width: 27%;
     height: auto;
     padding: 1.5%;
     border-radius: 12%;
@@ -252,21 +253,97 @@ p{
 
 
 .farvevalg {
-    width: fit-content;
-    padding: 20px 34px;
+    width: 195%;
+    padding: 8% 8%;
     display: flex;
     align-items: center;
-    gap: 18px;
+    gap: 10%;
     border: 3px solid #7d797a;
     border-radius: 56px;
     margin-top: 19px;
+    justify-content: center;
+    background-color: #ffffff;
+    
 }
-  .product-cards {
+.graphite-black{
+     background-color: transparent;
+    border: none;
+    padding:0;
+    cursor:pointer;
+    color: #000000;
+    
+}
+
+.sort-knap{
+    height: 25px;
+  width: 25px;
+  background-color: #000000;
+  border-radius: 50%;
+  display: inline-block;
+
+}
+
+.sort-farvevalg{
     display: flex;
+    flex-direction: row-reverse;
+    align-content: center;
+    align-items: center;
+}
+
+.titanium-grey{
+     background-color: transparent;
+    border: none;
+    padding:0;
+    cursor:pointer;
+    color:#000000;
+}
+
+.grey-knap{
+      height: 25px;
+  width: 25px;
+  background-color: #5B5B5B;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.grey-farvevalg{
+    display: flex;
+    flex-direction: row-reverse;
+    align-content: center;
+    align-items: center;
+}
+
+.forest-green{
+     background-color: transparent;
+    border: none;
+    padding:0;
+    cursor:pointer;
+    color:#000000;
+}
+
+.green-knap{
+     height: 25px;
+  width: 25px;
+  background-color: #1D3929;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.green-farvevalg{
+       display: flex;
+    flex-direction: row-reverse;
+    align-content: center;
+    align-items: center;
+}
+
+
+
+  .product-cards {
+   display: flex;
     flex-direction: row;
     align-content: center;
-    justify-content: space-evenly;
     align-items: center;
+    justify-content: flex-end;
 }
 article {
     margin: 0 0 0 2%;
@@ -335,6 +412,7 @@ article {
 
 .funktion-sektion{
     background-color:white;
+    margin-bottom: 5%;
 }
 
 .funktioner-tekst-billede
