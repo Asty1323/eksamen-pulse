@@ -116,7 +116,7 @@ h1{
 h2{
    color: white; 
    font-family:var(--font-family);
-   font-size: 24px;
+   font-size: 20px;
    font-style: normal;
    font-weight: 400;
    line-height: normal;
@@ -126,6 +126,7 @@ h2{
 #herosektion-tekst
 {
 margin-left: 0px;
+font-size:18px;
     
 }
 .heropage-tekst-button
@@ -445,13 +446,38 @@ display: flex;
 
 /* ================= App ================= */
 
-.New-app{
-background-color: var(--primary-color);
+
+.app-section{
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+    align-items:center;
+    gap:80px; 
+    background-color:#D8D8DF;
+    border-radius:30px;
+    padding: 60px 80px;
+    max-width:1300px;
+    margin:60px auto;
+    color:#000000;
+}
+
+.app-picture{
+width:437px;
+height:auto;
+object-fit: contain;
+}
+
+.app-content{
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    max-width:440px;
 }
 
 
 #h5-app{
-    font-size: 30px;
+    font-size: 50px;
+    color:#000000;
 }
 
 
@@ -475,66 +501,50 @@ width: 175px;
 
 #box-1{
     display: flex;
-    position: relative;
-    right: -52%;
-    bottom: 766px;
-    width: 30%;
-    text-align: left;
-    padding: 45px;
-    background: linear-gradient(120deg, #555, #292626);
-    border-radius: 27px;
-    flex-direction: column;
-    width: 493px;
-    height: 455px;
-    border-radius: 20px;
-    color: white;
+    flex-direction:column;
+    gap:16px;
+    text-align:left;
+    background:transparent;
+    padding:0;
+    width:100%;
+    height:auto;
+    color:#000000;
 
 
 }
    
 
 
-    #app-list{color: white;
-       /*  position: relative;
-        right: -25px; */
+    #app-list{color: rgb(0, 0, 0);
+      font-size:18px;
+      display:flex;
+      flex-direction: column;
     }
 
 
-    #pulse-app{color: white;
-   /*  position: relative;
-    left: -150px; */
+    #pulse-app{color: rgb(0, 0, 0);
+   font-size:18px;
     }
 
 
-    #forgænger-til-liste{ color: white;
-        /* position: relative;
-        left: -150px; */
-
-
+    #forgænger-til-liste{ color: rgb(0, 0, 0);
+       font-size:18px;
     }
 
 
     #sidste-tekst{
-        /* position: relative;
-        left: -145px; */
-        color: white;
+        color: rgb(0, 0, 0);
+        font-size:18px;
     }
 
 
     #underoverskrift{
-        color: white;
-      /*   position: relative;
-        left: -150px; */
+        color: rgb(0, 0, 0);
+        font-size:20px;
     }
 
 
-    #app-picture{
-        /*  position: relative;
-        left: -30%;
-        width: 276px;
-        height: 464px;
-        top: 49px; */
-    }
+   
 
     
 /* ================= Snoet linje med appens funktioner ================= */
