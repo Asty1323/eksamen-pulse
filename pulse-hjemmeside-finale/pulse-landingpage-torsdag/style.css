@@ -493,9 +493,10 @@ object-fit: contain;
     color:black;
     font-weight:var(--font-weight-bold);
     border:none;
-    border-radius:10px;
-    padding:12px 10px;
-    box-shadow:0 4px 10px rgba(0, 0, 0, 0.15)
+    border-radius:20px;
+    padding:12px 35px;
+    box-shadow:0 4px 10px rgba(0, 0, 0, 0.15);
+    font-family:var(--font-family);
 
 }
 
@@ -548,159 +549,10 @@ object-fit: contain;
    
 
     
-/* ================= Snoet linje med appens funktioner ================= */
-
-.feature{
-   min-height: 300px;
-   padding: 50px 90px;
-   display: grid;
-   align-items: center;
-   gap: 80px;
-   background: #242323;
-}
-
-
-
-
-.boks5{
-   display: flex;
-   justify-content: space-between;
-   align-items: center;
-   gap: 30px;
-
-
-   width: 100%;
-   max-width: 1000px;
-   margin: 0 auto;
-   padding: 30px;
-
-
-   border-radius: 20px;
-   box-sizing: border-box;
-}
-
-
-.boks5 img {
- display: block;
- width: 442px;
- max-width: 45%;
- height: auto;
-}
-
-
-.boks6{
-   display: flex;
-   justify-content: space-between;
-   align-items: center;
-   gap: 30px;
-
-
- /*   width: 100%; */
-   max-width: 1000px;
-   margin: 0 auto;
-   padding: 30px;
-
-
-   border-radius: 20px;
-   box-sizing: border-box;
-}
-
-
-.boks6 img {
- display: block;
- width: 442px;
- max-width: 45%;
- height: auto;
-}
-
-
-.boks7{
-   display: flex;
-   justify-content: space-between;
-   align-items: center;
-   gap: 30px;
-
-
-  /*  width: 100%; */
-   max-width: 1000px;
-   margin: 0 auto;
-   padding: 30px;
-
-
-   border-radius: 20px;
-   box-sizing: border-box;
-}
-
-
-.boks7 img {
- display: block;
- width: 442px;
- max-width: 45%;
- height: auto;
-}
-
-
-.boks8{
-   display: flex;
-   justify-content: space-between;
-   align-items: center;
-   gap: 30px;
-
-
-   width: 100%;
-   max-width: 1000px;
-   margin: 0 auto;
-   padding: 30px;
-
-
-   border-radius: 20px;
-   box-sizing: border-box;
-}
-
-
-.boks8 img {
- display: block;
- width: 442px;
- max-width: 45%;
- height: auto;
-}
-
-
-.boks9{
-   display: flex;
-   justify-content: space-between;
-   align-items: center;
-   gap: 30px;
-
-
-   width: 100%;
-   max-width: 1000px;
-   margin: 0 auto;
-   padding: 30px;
-
-
-   border-radius: 20px;
-   box-sizing: border-box;
-}
-
-
-.boks9 img {
- display: block;
- width: 442px;
- max-width: 45%;
- height: auto;
-}
-
-
-.omvendt {
- flex-direction: row-reverse;
-}
-
 
 /* <!-- ================= Easy Connect ================= --> */
 
 .connect-sektion {
-/*  width: 100%; */
  padding: 45px;
  box-sizing: border-box;
  background-size: cover;
@@ -710,27 +562,35 @@ object-fit: contain;
 
 .connect-boks{
    display:flex;
-   flex-direction: row;
-   align-content: center;
-   justify-content: space-evenly;
-  /*  width: 100%; */
-   max-width: 1900px;
-   min-height: 750px;
-   margin: 70px;
-   padding: 60px;
-   background-color: rgba(65, 65, 65, 0.92);
-   border-radius: 35px;
-   box-sizing: border-box;
-   overflow: hidden;
-   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
-}
+    flex-direction:row;
+    justify-content:center;
+    align-items:center;
+    gap:80px; 
+    background-color:#363434;
+    border-radius:30px;
+    padding: 60px 80px;
+    max-width:1300px;
+    margin:60px auto;
+    color:black;}
 
 
 .connect-billeder {
-   display: flex;
-   align-items: flex-end;
-   gap: 30px;
-   
+    width:437px;
+    height:auto;
+    object-fit: contain;
+    
+}
+
+.easy-connect{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    text-align: left;
+    background: transparent;
+    padding: 0;
+    width: 100%;
+    height: auto;
+    color: #000000;
 }
 
 
