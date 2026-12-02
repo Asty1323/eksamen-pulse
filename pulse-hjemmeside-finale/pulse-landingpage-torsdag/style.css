@@ -409,7 +409,7 @@ article {
 .funktioner{
     display:flex;
     background-color:#ffffff;
-    overflow:auto;
+    overflow:auto; /*gør sådan at man kan scrole vandret*/
 
 }
 .funktioner button
@@ -556,8 +556,9 @@ object-fit: contain;
 
 .easy-connect h3{
     font-size: 30px;
+    line-height: 1.15;
     color: white;
-    font-family: 'Michroma';
+    font-family: var(--font-family);
     line-height: 100%;
     margin-bottom: 20px;
 
@@ -570,13 +571,36 @@ object-fit: contain;
  margin:60px auto;
 }
 
+.connect-sektion h2{
+    color:white;
+    font-size:var(--font-size-xl);
+    font-weight:400;
+    margin-top:24px;
+    text-align: left;
+}
+
+.easy-connect p{
+    font-size:var(--font-size-medium);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.connect-liste{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+    padding-left:20px; /*rykker listen så punkterne passer med resten af teksten på siden*/
+    font-size:var(--font-size-medium);
+    line-height:1.5;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    max-width: 520px;
+}
 
 .connect-boks{
    display:flex;
     flex-direction:row;
-    justify-content:center;
+    justify-content:space-between;
     align-items:center;
-    gap:80px; 
+    gap:60px; 
     background-color:#363434;
     border-radius:30px;
     padding: 60px 80px;
@@ -586,21 +610,57 @@ object-fit: contain;
 
 
 .connect-billeder {
-    width:437px;
+    width:460px;
+    height:440px;
+   position:relative;
+   flex-shrink:0;
+}
+
+.img-telefon{
+  position:absolute;
+  left:0;
+  top:77px;
+  width:210px;
+  height:auto; /*gør at den følger "width" så højden passer*/
+  z-index:1;
+}
+
+.img-ur{
+    position:absolute;
+    left:107px;
+    bottom:31px;
+    width:190px;
     height:auto;
-    object-fit: contain;
-    
+    z-index:2;
+
+}
+
+.img-hoeretelefoner{
+    position:absolute;
+    right:38px;
+    bottom:32px;
+    width:150px;
+    height:auto;
+    z-index:3;
+}
+
+.img-bluetooth{
+    position: absolute;
+    right: 155px;
+    bottom: 52px;
+    width: 71px;
+    height: auto;
+    z-index: 4;
 }
 
 .easy-connect{
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 20px;
     text-align: left;
     background: transparent;
     padding: 0;
-    width: 100%;
-    height: auto;
+    max-width: 520px;
     color: #ffffff;
 }
 
@@ -615,11 +675,16 @@ object-fit: contain;
 
 
 .anmeldelser {
-   width: 100%;
    margin: 0 auto;
-   padding: 30px 70px 10px;
-   background-color: #656363;
-   box-sizing: border-box;
+    padding: 30px 70px 10px;
+    background-color: #656363;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: max-content;
+    max-width: 1500px;
+    gap: 1rem;
 }
 
 
@@ -652,7 +717,7 @@ object-fit: contain;
 }
 
 
-.boks10{
+.anmeldelse-kort{
    width: 100%;
    margin: 0;
    max-width: 230px;
@@ -663,48 +728,6 @@ object-fit: contain;
 }
 
 
-.boks11{
-   width: 100%;
-   margin: 0;
-   max-width: 230px;
-   min-height: 200px;
-   padding: 30px 10px 10px;
-   background-color: #bbb8b8;
-   box-sizing: border-box;
-}
-
-
-.boks12{
-   width: 100%;
-   margin: 0;
-   max-width: 230px;
-   min-height: 200px;
-   padding: 30px 10px 10px;
-   background-color: #bbb8b8;
-   box-sizing: border-box;
-}
-
-
-.boks13{
-   width: 100%;
-   margin: 0;
-   max-width: 230px;
-   min-height: 200px;
-   padding: 30px 10px 10px;
-   background-color: #bbb8b8;
-   box-sizing: border-box;
-}
-
-
-.boks14{
-   width: 100%;
-   margin: 0;
-   max-width: 230px;
-   min-height: 200px;
-   padding: 30px 10px 10px;
-   background-color: #bbb8b8;
-   box-sizing: border-box;
-}
 
 
 .stjerner{
