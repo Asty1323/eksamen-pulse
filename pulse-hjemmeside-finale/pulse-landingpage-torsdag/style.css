@@ -131,7 +131,8 @@ h2{
 margin-left: 0px;
 font-size:18px;
 color:#C8C8C8;
-font-family:
+font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
     
 }
 .heropage-tekst-button
@@ -408,6 +409,7 @@ article {
 .funktioner{
     display:flex;
     background-color:#ffffff;
+    overflow:auto;
 
 }
 .funktioner button
@@ -550,6 +552,17 @@ object-fit: contain;
     
 
 /* <!-- ================= Easy Connect ================= --> */
+
+
+.easy-connect h3{
+    font-size: 30px;
+    color: white;
+    font-family: 'Michroma';
+    line-height: 100%;
+    margin-bottom: 20px;
+
+
+}
 
 .connect-sektion {
  padding:0 45px;
