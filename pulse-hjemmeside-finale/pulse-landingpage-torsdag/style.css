@@ -13,7 +13,7 @@ box-sizing: border-box;
     --secondary-conlor: #8fa70e; 
     --white: #ffffff;
     --light-gray: #eeeeee;
-    --font-family: 'Michroma', sans-serif;
+    --font-family: 'Michroma', "sans serif";
     --font-size-small: 13px;
     --font-size-base: 16px;
     --font-size-medium: 18px;
@@ -40,6 +40,8 @@ background-position: center;
 margin:0;
 padding:0;
 }
+
+p{color:white;}
 /* ================= Herosektion ================= */
 
 #watch
@@ -128,6 +130,8 @@ h2{
 {
 margin-left: 0px;
 font-size:18px;
+color:#C8C8C8;
+font-family:
     
 }
 .heropage-tekst-button
@@ -247,12 +251,7 @@ h3{
 
 
 }
-p{
-    color: #C8C8C8;
-    font-family: Inter;
-    font-size: 16px;
-    font-style: normal;
-}
+
 
 
 
@@ -589,7 +588,7 @@ object-fit: contain;
     padding: 0;
     width: 100%;
     height: auto;
-    color: #000000;
+    color: #ffffff;
 }
 
 
