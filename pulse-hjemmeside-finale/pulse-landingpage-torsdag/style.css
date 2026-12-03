@@ -267,6 +267,7 @@ h3{
     margin-bottom: -14%;
     justify-content: center;
     background-color: #ffffff;
+    z-index:10;/*skrev det her da noget af billede dækkede den grønne knap så har gjort så knappen er et lag over*/
     
 }
 .graphite-black{
