@@ -212,16 +212,13 @@ margin-top: -17px;
 /* ================= PRODUCTS ================= */
 .products
 {
-    /* padding: 50px;
-    margin:36px;
-    margin-top: 200px; */
     margin-bottom:200px;
     background: linear-gradient(
         120deg,
         #555,
         #292626
     );
-
+    padding: 2% 5%;
     
 
     border-radius: 30px;
@@ -229,10 +226,12 @@ margin-top: -17px;
     /* margin-right:6%;  */
 }
 .product-cards img {
-    width: 27%;
+    position: relative;
+    width: 96%;
     height: auto;
     padding: 1.5%;
     border-radius: 12%;
+    left: 132%;
 }
 
 h3{
@@ -264,7 +263,8 @@ h3{
     gap: 10%;
     border: 3px solid #7d797a;
     border-radius: 56px;
-    margin-top: 19px;
+    margin-top: 50px;
+    margin-bottom: -14%;
     justify-content: center;
     background-color: #ffffff;
     
