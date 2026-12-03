@@ -683,7 +683,7 @@ object-fit: contain;
     flex-direction: row;
     justify-content: space-between;
     width: max-content;
-    max-width: 1500px;
+    max-width: 1525px;
     gap: 1rem;
 }
 
@@ -728,12 +728,18 @@ object-fit: contain;
    box-sizing: border-box;
 }
 
-.anmeldse-kort h6{
+h6{
     font-size:20px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight:var(--font-weight-medium);
+    margin-bottom: 5%;
+
 }
 
-.anmeldelse-tekst p{
-    font-size:20px;
+.anmeldelser p{
+    font-size:16px;
+    color:#000000;
+    margin-bottom: 22%;
 }
 
 .stjerner{
@@ -752,6 +758,12 @@ object-fit: contain;
     font-size: 14px;
     align-content: center;
     flex-wrap: wrap;
+    margin-top: -7%;
+
+}
+
+.tom{
+    background-color:#555;
 }
 
 
