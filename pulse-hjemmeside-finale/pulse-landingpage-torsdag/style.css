@@ -126,6 +126,20 @@ h2{
 
 }
 
+h4{
+   color: white;
+    font-family: var(--font-family);
+    font-size: 27px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    display: flex;
+    align-items: center;
+
+}
+
+
+
 #herosektion-tekst
 {
 margin-left: 0px;
