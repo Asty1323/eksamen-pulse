@@ -48,7 +48,7 @@ else if(knap.classList.contains("green-farvevalg")){
 
     produktBoks.style.background=ur[2].baggrund;/*skifter baggrunden hvis det ovenover er sandt, altså hvis man klikker på "grøn"*/
 }
-farveKnapper.forEach((k)=>k.classList.remove("aktiv"));
-knap.classList.add("aktiv");
+/* farveKnapper.forEach((k)=>k.classList.remove("aktiv"));
+knap.classList.add("aktiv"); */
 });
 });
