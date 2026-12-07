@@ -2,7 +2,7 @@
 
 const ur=[
     {
-        farve: "graphite black", 
+        farve: "graphite black", /*objektet er kryldeparantes og alt indeni er propeties  */
         billede: "img/graphite-black-ur.png",
         baggrund: "linear-gradient(120deg,#555,#292626)"
 
