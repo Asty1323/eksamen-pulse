@@ -32,7 +32,7 @@ box-sizing: border-box;
 
 body
 {
-background-image: url(img/cykel-billede.png);
+background-image: url(../img/cykel-billede.png);
 background-size: cover;
 background-repeat: no-repeat;
 background-attachment: fixed;
